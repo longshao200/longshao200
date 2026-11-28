@@ -1,0 +1,19 @@
+{
+  "name": "pixel-quest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pixel Quest - 2D pixel-art forest platformer prototype built with Phaser 3 and TypeScript",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.11"
+  }
+}
